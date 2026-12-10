@@ -48,3 +48,7 @@ Developed as a Computer Science portfolio project.
 ## Homepage Preview
 
 ![SmartCV Homepage](homepage.png)
+
+## Resume Builder Preview
+
+![SmaerCV Resume Builder](resume-builder.png)
