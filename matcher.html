@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartCV | Job Matcher</title>
+    <link rel="stylesheet" href="css/matcher.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+    <nav class="navbar">
+
+        <div class="logo">
+            Smart<span>CV.</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume Builder</a></li>
+            <li><a href="matcher.html">Job Matcher</a></li>
+        </ul>
+
+    </nav>
+    </header>
+
+    <main class="matcher-container">
+
+        <h1>Find Your Job Match</h1>
+        <p>Compare your skills with a job description and discover your compatibility.</p>
+
+        <section class="matcher-form">
+
+            <label for="candidateSkills">Your Skills</label>
+            <textarea
+                id="candidateSkills"
+                placeholder="Example: HTML, CSS, JavaScript, Python, Figma">
+            </textarea>
+
+            <label for="jobDescription">Job Description</label>
+            <textarea
+                id="jobDescription"
+                placeholder="Paste the job description here...">
+            </textarea>
+
+            <button type="button" id="analyzeBtn">
+                Analyze Job Match
+            </button>
+
+        </section>
+
+        <section id="matchResult">
+            <h2>Match Results</h2>
+            <p>Your job match results will appear here.</p>
+        </section>
+
+    </main>
+
+    <script src="js/matcher.js"></script>
+
+</body>
+</html>

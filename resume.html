@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartCV | Resume Builder</title>
+
+    <link rel="stylesheet" href="css/resume.css">
+</head>
+
+<body>
+
+    <header class="builder-header">
+        <h2>Smart<span>CV.</span></h2>
+        <a href="index.html">Back to Home</a>
+    </header>
+
+    <main class="builder-container">
+
+        <section class="form-section">
+
+            <h1>Create Your Resume</h1>
+            <p>Enter your details to build your professional resume.</p>
+
+            <form id="resumeForm">
+
+                <h3>Personal Information</h3>
+
+                <label>Full Name</label>
+                <input type="text" id="fullName"
+                    placeholder="Enter your full name">
+
+                <label>Email Address</label>
+                <input type="email" id="email"
+                    placeholder="Enter your email">
+
+                <label>Phone Number</label>
+                <input type="tel" id="phone"
+                    placeholder="Enter your phone number">
+
+                <label>Location</label>
+                <input type="text" id="location"
+                    placeholder="City, Country">
+
+                <label for="linkedin">LinkedIn Profile</label>
+                <input type="url" id="linkedin"
+                    placeholder="https://www.linkedin.com/in/yourprofile"
+>
+                <label for="github">GitHub Profile</label>
+                <input type="url" id="github"
+                placeholder="https://github.com/yourusername"
+>    
+                <label>Professional Summary</label>
+                <textarea id="summary"
+                    placeholder="Write a short professional summary"></textarea>
+
+                <h3>Education</h3>
+
+                <label>Degree</label>
+                <input type="text" id="degree"
+                    placeholder="e.g. B.Sc Computer Science">
+
+                <label>College / University</label>
+                <input type="text" id="college"
+                    placeholder="Enter college name">
+
+                <label>Graduation Year</label>
+                <input type="text" id="year"
+                    placeholder="e.g. 2026">
+
+                <h3>Technical Skills</h3>
+
+                <textarea id="skills"
+                    placeholder="HTML, CSS, JavaScript, Python..."></textarea>
+
+                <h3>Projects</h3>
+
+                <div id="projectContainer">
+
+                <div class="project-entry">
+
+                <label>Project Name</label>
+                <input type="text" class="project-name"
+                     placeholder="Enter project name">
+
+                <label>Project Description</label>
+                <textarea class="project-description"
+                       placeholder="Describe your project"></textarea>
+
+               </div>
+
+               </div>
+
+                <button type="button" id="addProjectBtn">
+                    + Add Another Project
+                </button>
+
+                <button type="button" id="previewBtn">
+                    Generate Resume Preview
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="preview-section">
+
+            <h2>Resume Preview</h2>
+
+            <div id="resumePreview">
+
+                <h1 id="previewName">Your Name</h1>
+                <p id="previewContact">Email | Phone | Location</p>
+
+                <hr>
+
+                <h3>Professional Summary</h3>
+                <p id="previewSummary">Your summary will appear here.</p>
+
+                <h3>Education</h3>
+                <p id="previewEducation">Your education will appear here.</p>
+
+                <h3>Technical Skills</h3>
+                <p id="previewSkills">Your skills will appear here.</p>
+
+                <h3>Projects</h3>
+
+                <div id="previewProjects">
+                <p>Your projects will appear here.</p>
+                </div>
+            </div>
+
+             <button type="button" id="downloadBtn">Download Resume PDF</button>
+
+
+        </section>
+
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="js/resume.js"></script>
+
+</body>
+</html>
