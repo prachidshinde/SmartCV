@@ -51,4 +51,8 @@ Developed as a Computer Science portfolio project.
 
 ## Resume Builder Preview
 
-![SmaerCV Resume Builder](resume-builder.png)
+![SmartCV Resume Builder](resume-builder.png)
+
+## Job Matcher Preview
+
+![SmartCV Job Matcher](job-matcher.png)
