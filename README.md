@@ -44,3 +44,7 @@ How to Run
 Author
 
 Developed as a Computer Science portfolio project.
+
+## Homepage Preview
+
+![SmartCV Homepage](homepage.png)
